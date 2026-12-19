@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1d080e">
+<title>For Anuja</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path fill='%23e2c393' d='M12 21S3 14.6 3 8.6A4.9 4.9 0 0 1 12 6a4.9 4.9 0 0 1 9 2.6C21 14.600 12 21 12 21z'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --wine: #1d080e;
+  --wine-deep: #140509;
+  --wine-raised: #2d0f18;
+  --champagne: #e2c393;
+  --ivory: #f7ede2;
+  --soft: #d0b4ac;
+  --line: rgba(226, 195, 147, .28);
+  --display: 'Cormorant', Georgia, serif;
+  --body: 'Jost', system-ui, sans-serif;
+  color-scheme: dark;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body {
+  font-family: var(--body);
+  font-size: 1.0625rem;
+  font-weight: 300;
+  line-height: 1.7;
+  color: var(--ivory);
+  background: var(--wine);
+  overflow-x: hidden;
+}
+h1, h2, h3 { font-family: var(--display); font-weight: 500; line-height: 1.1; text-wrap: balance; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--champagne); outline-offset: 4px; }
+
+/* Nav */
+nav {
+  position: fixed; inset: 0 0 auto; z-index: 20;
+  display: flex; justify-content: space-between; align-items: center;
+  height: 4.5rem; padding: 0 clamp(1.25rem, 4vw, 3rem);
+  background: var(--wine-deep);
+  border-bottom: 1px solid var(--line);
+}
+.logo {
+  font-family: var(--display); font-size: 1.9rem; font-weight: 500; font-style: italic;
+  line-height: 1; color: var(--champagne); text-decoration: none;
+}
+.links { display: flex; gap: 2.25rem; list-style: none; }
+.links a { text-decoration: none; font-weight: 400; line-height: 1; padding: .5rem 0; transition: color .25s; }
+.links a:hover { color: var(--champagne); }
+
+/* Hero */
+.hero {
+  min-height: min(100svh, 820px); padding: 6.5rem clamp(1.5rem, 5vw, 4rem) 3rem; background: var(--wine-deep);
+  display: grid; grid-template-columns: auto minmax(0, 340px); justify-content: center; align-items: center;
+  gap: clamp(2rem, 8vw, 7rem);
+}
+.hero h1 { font-size: clamp(4rem, 11vw, 9rem); font-weight: 400; line-height: .9; margin-bottom: 2.25rem; }
+.hero h1 em { display: block; color: var(--champagne); }
+.hero .lead { max-width: 27rem; font-size: 1.2rem; color: var(--soft); margin-bottom: 2.5rem; }
+.hero .shot img { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
+.actions { display: flex; flex-wrap: wrap; gap: 1rem; }
+.btn {
+  padding: .85rem 2.1rem; border: 1px solid var(--champagne); text-decoration: none; font-weight: 400;
+  color: var(--champagne); transition: background .25s, color .25s;
+}
+.btn.solid, .btn:hover { background: var(--champagne); color: var(--wine-deep); }
+.btn.solid:hover { background: var(--ivory); }
+
+/* Sections */
+section { padding: clamp(4.5rem, 10vw, 8rem) 1.5rem; }
+.wrap { max-width: 1080px; margin: 0 auto; }
+.head { margin-bottom: clamp(2.5rem, 5vw, 4rem); }
+#memories .head { max-width: 760px; margin-inline: auto; }
+.head.mid { text-align: center; }
+.head h2 { font-size: clamp(2.6rem, 6vw, 4.25rem); }
+.head p { color: var(--soft); }
+
+/* Together */
+.together { text-align: center; background: var(--wine-deep); border-block: 1px solid var(--line); }
+.together .dur {
+  display: block; font-family: var(--display); font-size: clamp(2.7rem, 8vw, 5.75rem);
+  line-height: 1.1; color: var(--champagne); margin-top: .75rem; text-wrap: balance; font-variant-numeric: lining-nums;
+}
+.together .intro { font-size: 1.2rem; color: var(--soft); }
+.counts { margin-top: 1.5rem; font-size: 1.2rem; color: var(--soft); font-variant-numeric: tabular-nums; }
+
+/* Timeline */
+.timeline { list-style: none; max-width: 900px; }
+.timeline li {
+  display: grid; grid-template-columns: 12rem 1fr; gap: 3.5rem; position: relative; padding-bottom: 4rem;
+}
+.timeline li:last-child { padding-bottom: 0; }
+.timeline li::before {
+  content: ''; position: absolute; left: 13.75rem; top: .9rem; bottom: -.9rem; width: 1px; background: var(--line);
+}
+.timeline li:last-child::before { display: none; }
+.timeline li::after {
+  content: ''; position: absolute; left: calc(13.75rem - 5px); top: .75rem; width: 11px; height: 11px;
+  background: var(--champagne); transform: rotate(45deg);
+}
+.when {
+  font-family: var(--display); font-style: italic; font-size: 1.6rem; line-height: 1.3;
+  color: var(--champagne); text-align: right; text-wrap: balance; font-variant-numeric: lining-nums;
+}
+.timeline h3 { font-size: 2.1rem; margin-bottom: .75rem; }
+.timeline p { color: var(--soft); font-size: 1.15rem; max-width: 34rem; }
+
+/* Reasons */
+.reasons { background: var(--wine-deep); border-block: 1px solid var(--line); }
+.why { list-style: none; border-top: 1px solid var(--line); }
+.why li {
+  display: grid; grid-template-columns: 1.4fr 1fr; gap: 2rem; align-items: baseline;
+  padding: 1.5rem 0; border-bottom: 1px solid var(--line);
+}
+.why h3 { font-size: clamp(2.2rem, 5vw, 3.6rem); font-weight: 400; color: var(--champagne); }
+.why p { color: var(--soft); font-size: 1.1rem; }
+
+/* Memories: each row keeps every photo uncropped at one shared height */
+.row { display: flex; align-items: flex-start; gap: 1.5rem; max-width: 760px; margin: 0 auto 2.25rem; }
+/* Photos look like prints: ivory border, fine gold line, then tape or gold corners */
+.photo, .shot .print {
+  position: relative; display: block; padding: clamp(5px, 1.1vw, 10px); border: 0; background: var(--ivory);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, .5); transform: rotate(var(--t, 0deg));
+}
+.photo { flex: var(--r) 1 0; min-width: 0; cursor: zoom-in; transition: transform .45s ease; }
+.photo img { display: block; width: 100%; aspect-ratio: var(--r); object-fit: cover; }
+.photo img, .print img { outline: 1px solid #b8935a; outline-offset: 2px; }
+.photo:hover, .photo:focus-visible { transform: rotate(0deg) scale(1.04); z-index: 2; }
+.tape::before {
+  content: ''; position: absolute; z-index: 1; top: -11px; left: 50%; width: 38%; max-width: 84px; height: 22px;
+  transform: translateX(-50%) rotate(var(--tape, -4deg));
+  background: repeating-linear-gradient(90deg, rgba(255, 255, 255, .16) 0 2px, transparent 2px 7px), rgba(214, 178, 122, .88);
+  clip-path: polygon(0 0, 3% 25%, 0 50%, 3% 75%, 0 100%, 100% 100%, 97% 75%, 100% 50%, 97% 25%, 100% 0);
+}
+.corners::after {
+  --g: #c9a164; --c: clamp(18px, 3vw, 30px);
+  content: ''; position: absolute; inset: -4px; pointer-events: none;
+  background:
+    linear-gradient(135deg, var(--g) 50%, transparent 50.5%) 0 0,
+    linear-gradient(225deg, var(--g) 50%, transparent 50.5%) 100% 0,
+    linear-gradient(45deg, var(--g) 50%, transparent 50.5%) 0 100%,
+    linear-gradient(315deg, var(--g) 50%, transparent 50.5%) 100% 100%;
+  background-size: var(--c) var(--c); background-repeat: no-repeat;
+}
+dialog {
+  margin: auto; border: 0; background: none; max-width: 94vw; max-height: 94vh; overflow: visible;
+}
+dialog::backdrop { background: rgba(14, 3, 6, .93); }
+dialog img { display: block; max-width: 94vw; max-height: 84vh; }
+dialog .bar { display: flex; justify-content: center; gap: .75rem; margin-top: 1rem; }
+dialog button {
+  font: 400 1rem var(--body); color: var(--champagne); background: none; border: 1px solid var(--line);
+  padding: .5rem 1.25rem; cursor: pointer;
+}
+dialog button:hover { background: var(--wine-raised); }
+
+/* Letter */
+.letter {
+  max-width: 760px; margin: 0 auto; padding: clamp(2rem, 7vw, 5rem);
+  background: #f6ebdc; color: #38121c; font-family: var(--display); font-weight: 500;
+  font-size: clamp(1.3rem, 2.6vw, 1.5rem); line-height: 1.6;
+  outline: 1px solid #b98f58; outline-offset: -14px;
+}
+.letter p + p { margin-top: 1.5rem; }
+.letter .sign { margin-top: 2.5rem; font-style: italic; font-size: 1.9rem; color: #7c1f35; }
+
+/* Song */
+.song { background: var(--wine-deep); border-top: 1px solid var(--line); }
+.player { max-width: 640px; margin: 0 auto; border: 1px solid var(--line); padding: .75rem; }
+.player iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; }
+
+footer { text-align: center; padding: 3rem 1.5rem; color: var(--soft); background: var(--wine-deep); border-top: 1px solid var(--line); }
+
+/* Reveal on scroll: only hidden when JS is running */
+.js .reveal { opacity: 0; transform: translateY(22px); transition: opacity .9s ease, transform .9s ease; }
+.js .reveal.in { opacity: 1; transform: none; }
+
+@media (max-width: 760px) {
+  nav { justify-content: center; }
+  .links { display: none; }
+  .timeline li, .timeline li:last-child { display: block; padding-left: 2rem; }
+  .timeline li::before { left: 5px; }
+  .timeline li::after { left: 0; }
+  .when { text-align: left; margin-bottom: .5rem; }
+  .why li { grid-template-columns: 1fr; gap: .4rem; }
+}
+@media (max-width: 560px) {
+  .hero { grid-template-columns: 1fr; min-height: 0; }
+  .hero .shot { width: 62%; margin: 0 auto; }
+  .row { gap: .8rem; margin-bottom: 1.6rem; }
+  .tape::before { height: 16px; top: -8px; }
+  .row.wide { display: block; width: 80%; }
+  .row.wide .photo { display: block; width: 100%; }
+  .row.wide .photo + .photo { margin-top: 1.6rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .js .reveal { opacity: 1; transform: none; transition: none; }
+  .photo { transition: none; }
+}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<nav>
+  <a href="#top" class="logo">Anuja</a>
+  <ul class="links">
+    <li><a href="#story">Our story</a></li>
+    <li><a href="#reasons">Why I love you</a></li>
+    <li><a href="#memories">Memories</a></li>
+    <li><a href="#letter">A letter</a></li>
+    <li><a href="#song">Our song</a></li>
+  </ul>
+</nav>
+
+<header class="hero" id="top">
+  <div class="text">
+    <h1>For my <em>Anuja</em></h1>
+    <div class="actions">
+      <a href="#story" class="btn solid">Our story</a>
+      <a href="#letter" class="btn">Read my letter</a>
+    </div>
+  </div>
+  <div class="shot"><div class="print corners" style="--t:2.5deg"><img src="photos/cover.jpg" alt="A kiss on the cheek in front of a wall of pumpkins"></div></div>
+</header>
+
+<main>
+<section class="together">
+  <div class="wrap reveal">
+    <p><span class="intro">We have been dating for</span> <span class="dur" id="duration">2 months and 14 days</span></p>
+    <p class="counts">That's <span id="days">75</span> days, <span id="hours">1,800</span> hours, or <span id="minutes">108,000</span> minutes.</p>
+  </div>
+</section>
+
+<section id="story">
+  <div class="wrap">
+    <div class="head reveal"><h2>Our Story</h2></div>
+    <ol class="timeline">
+      <li class="reveal">
+        <div class="when">The day I asked you out<br>10/4/2026</div>
+        <div><h3>The Beginning</h3><p>The date I became your boyfriend. The day my lifelong wish was fulfilled.</p></div>
+      </li>
+      <li class="reveal">
+        <div class="when">Always</div>
+        <div><h3>My Favorite Memory With You</h3><p>I don't think I will ever have one favorite memory with you. Each and every day that I spend time with you will always be my favorite.</p></div>
+      </li>
+      <li class="reveal">
+        <div class="when">Today</div>
+        <div><h3>I Love You Today</h3><p>And I will continue to love you for the years coming, Anuja.</p></div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section id="reasons" class="reasons">
+  <div class="wrap">
+    <div class="head reveal"><h2>Reasons I Love You</h2></div>
+    <ul class="why">
+      <li class="reveal"><h3>Your Smile</h3><p>The whole room lights up, and so do I.</p></li>
+      <li class="reveal"><h3>Your Mind</h3><p>You see the world differently and teach me something new every day.</p></li>
+      <li class="reveal"><h3>You're My Person</h3><p>Out of everyone in the world, it's you.</p></li>
+      <li class="reveal"><h3>Your Cheeks</h3><p>My favorite cheeks in the whole world.</p></li>
+      <li class="reveal"><h3>You</h3><p>All of you, exactly as you are.</p></li>
+      <li class="reveal"><h3>The Way You Love Me</h3><p>I feel it every single day.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section id="memories">
+  <div class="wrap">
+    <div class="head reveal"><h2>Our Memories</h2></div>
+    <div class="row reveal">
+      <button class="photo tape" style="--r:.75;--t:-2.2deg;--tape:-4deg"><img src="photos/memory-1.jpg" alt="Holding hands in the car" loading="lazy"></button>
+      <button class="photo corners" style="--r:.75;--t:1.2deg"><img src="photos/memory-2.jpg" alt="Two photo booth strips tucked in a back pocket" loading="lazy"></button>
+      <button class="photo tape" style="--r:.601;--t:2.4deg;--tape:5deg"><img src="photos/memory-3.jpg" alt="The two of us making faces on a fair ride" loading="lazy"></button>
+    </div>
+    <div class="row wide reveal">
+      <button class="photo corners" style="--r:1.333;--t:-1.4deg"><img src="photos/memory-4.jpg" alt="The two of us in 2027 senior season sunglasses at sunset" loading="lazy"></button>
+      <button class="photo tape" style="--r:1.828;--t:1.5deg;--tape:-3deg"><img src="photos/memory-5.jpg" alt="Laughing together in front of a glass cabinet" loading="lazy"></button>
+    </div>
+    <div class="row reveal">
+      <button class="photo tape" style="--r:.75;--t:-1.8deg;--tape:4deg"><img src="photos/memory-6.jpg" alt="Roses and a letter board reading: Anu, may I be your boyfriend? Mwah" loading="lazy"></button>
+      <button class="photo corners" style="--r:.75;--t:1.6deg"><img src="photos/memory-7.jpg" alt="The two of us in pirate costumes under string lights" loading="lazy"></button>
+      <button class="photo tape" style="--r:.75;--t:-1.2deg;--tape:-5deg"><img src="photos/memory-8.jpg" alt="Throwing up peace signs, Anuja in a red Snoopy sweater" loading="lazy"></button>
+    </div>
+  </div>
+</section>
+
+<section id="letter">
+  <div class="wrap">
+    <div class="head mid reveal"><h2>A Letter for You</h2></div>
+    <div class="letter reveal">
+      <p>There are moments in life when you meet someone and you just know that you're gonna spend the rest of your life with them. You are that person for me, Anuja.</p>
+      <p>Loving someone has never ever felt so natural to me, Anuja. I'm just so grateful to be able to have someone like you in my life. I wouldn't trade anything in life for our relationship. You are just so precious to me.</p>
+      <p>I want to thank you for choosing me each and every day, even when we have arguments. I want to thank you for our dates, inside jokes, and ofc our calls every day. Thank you for being my safe place, my biggest cheerleader, my best friend.</p>
+      <p>I love you today, I will love you tomorrow, I will love you next week, I will love you next month, I will love you next year, I will love you for the rest of my life, Anuja. I know it.</p>
+      <p class="sign">Yours always,<br>Ganesh</p>
+    </div>
+  </div>
+</section>
+
+<section id="song" class="song">
+  <div class="wrap">
+    <div class="head mid reveal"><h2>Our Song</h2><p>Tattooed Heart by Ariana Grande</p></div>
+    <div class="player reveal">
+      <iframe src="https://www.youtube-nocookie.com/embed/H6DeIBK0yuc?rel=0" title="Tattooed Heart by Ariana Grande" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><p>Made with all my love for Anuja, <span id="year">2026</span></p></footer>
+
+<dialog id="viewer" aria-label="Photo viewer">
+  <img id="big" alt="">
+  <div class="bar"><button id="prev">Previous</button><button id="close">Close</button><button id="next">Next</button></div>
+</dialog>
+
+<script>
+const $ = id => document.getElementById(id);
+
+// Live count from the day he asked: October 4, 2026 (months are 0-based)
+const START = new Date(2026, 9, 4);
+function tick() {
+  const now = new Date();
+  let months = (now.getFullYear() - START.getFullYear()) * 12 + now.getMonth() - START.getMonth();
+  if (now.getDate() < START.getDate()) months--;
+  const anchor = new Date(START.getFullYear(), START.getMonth() + months, START.getDate());
+  const midnight = d => Date.UTC(d.getFullYear(), d.getMonth(), d.getDate());
+  const gap = (a, b) => Math.round((midnight(b) - midnight(a)) / 864e5);
+  const parts = [[Math.floor(months / 12), 'year'], [months % 12, 'month'], [gap(anchor, now), 'day']]
+    .filter(([n]) => n > 0).map(([n, unit]) => `${n} ${unit}${n === 1 ? '' : 's'}`);
+  const last = parts.pop();
+  $('duration').textContent = parts.length ? `${parts.join(', ')} and ${last}` : last;
+  $('days').textContent = gap(START, now).toLocaleString('en-US');
+  $('hours').textContent = Math.floor((now - START) / 36e5).toLocaleString('en-US');
+  $('minutes').textContent = Math.floor((now - START) / 6e4).toLocaleString('en-US');
+  $('year').textContent = now.getFullYear();
+}
+tick();
+setInterval(tick, 10000);
+
+const seen = new IntersectionObserver(entries => entries.forEach(e => {
+  if (e.isIntersecting) { e.target.classList.add('in'); seen.unobserve(e.target); }
+}), { threshold: .08 });
+document.querySelectorAll('.reveal').forEach(el => seen.observe(el));
+
+// Photo viewer
+const photos = [...document.querySelectorAll('.photo img')];
+let at = 0;
+const show = i => { at = (i + photos.length) % photos.length; $('big').src = photos[at].src; $('big').alt = photos[at].alt; };
+photos.forEach((img, i) => img.parentElement.addEventListener('click', () => { show(i); $('viewer').showModal(); }));
+$('prev').onclick = () => show(at - 1);
+$('next').onclick = () => show(at + 1);
+$('close').onclick = () => $('viewer').close();
+$('viewer').addEventListener('click', e => { if (e.target === $('viewer')) $('viewer').close(); });
+$('viewer').addEventListener('keydown', e => {
+  if (e.key === 'ArrowLeft') show(at - 1);
+  if (e.key === 'ArrowRight') show(at + 1);
+});
+</script>
+</body>
+</html>
